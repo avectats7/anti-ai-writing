@@ -17,7 +17,7 @@ Layer 1 fixes are substitutions. Layer 2 fixes are moves: cut a paragraph, reord
 - Fix 1: cut the stated takeaway
 - Fix 2: let one thread hang, under contract
 - Fix 3: stop manufacturing closure
-- Fix 4: name the feeling
+- Fix 4: name the feeling, drop the garnish
 - Fix 5: open on content
 - Fix 6: name something real
 - Fix 7: assume shared history
@@ -55,7 +55,7 @@ After:
 
 ## Fix 2: let one thread hang, under contract
 
-The move: keep the one real thing that does not serve the main argument, instead of editing it out. Most drafts started with it and lost it during tidying.
+The move: keep the one real second thread instead of editing it out. Most drafts started with it and lost it during tidying. The thread that works bears on the main point from another angle: the problem that qualifies the headline number, the related item still in progress. In the research, that is the human pattern: second threads that echo the main theme, not unrelated tangents.
 
 An open item in a piece someone is paying for carries a contract. Three fields, all of them:
 
@@ -73,7 +73,7 @@ After:
 >
 > Separately, call tracking still isn't firing on the Spanish pages, so the lead count is a floor rather than a total. It doesn't affect the CPA figure. I'm on it and I'll have a cause or a workaround by the 29th.
 
-The second paragraph does not serve the first. That is the point. It also names an owner, a date, and what the problem does and does not touch, which is what keeps it from reading as an apology.
+The second paragraph is not part of the summary. It qualifies the summary: the lead count is a floor. That is the point. It also names an owner, a date, and what the problem does and does not touch, which is what keeps it from reading as an apology.
 
 ---
 
@@ -95,9 +95,9 @@ After:
 
 ---
 
-## Fix 4: name the feeling
+## Fix 4: name the feeling, drop the garnish
 
-The move: replace the physical description with the plain word.
+The move: replace the physical description with the plain word. Then cut the sensory and inner-life garnish around it.
 
 | Body report | Named |
 |---|---|
@@ -108,6 +108,17 @@ The move: replace the physical description with the plain word.
 | a strange lightness came over me | I was relieved |
 
 Keep the physical version only when the physical thing happened and matters: "the room went quiet" is fine if you are describing what a room actually did in a meeting you are reporting on.
+
+The same move covers the senses and the inner monologue. The plain version adds nothing that the original did not say:
+
+| Garnish | Plain |
+|---|---|
+| the office still smelled of coffee from the morning stand-up when the numbers came in | the numbers came in |
+| as autumn settles in, it feels like the right time to revisit the plan | let's revisit the plan |
+| I found myself sitting with that question for most of the weekend | I thought about it over the weekend |
+| part of me wondered whether we had moved too fast | I think we moved too fast |
+
+Smell, light, weather, and season stay when they are the subject (a café, a heating product, a weather delay) or when they changed what happened. Otherwise they are decoration the reader has to read past.
 
 ---
 
@@ -232,7 +243,7 @@ Run these before an addition ships. Any failure means cut, not soften.
 
 ### Client email
 
-Apply: 1, 3, 5, 6, 7, 8. Skip 2 unless the loose end is real, relevant, and carries owner, date, and consequence.
+Apply: 1, 3, 4, 5, 6, 7, 8. Skip 2 unless the loose end is real, relevant, and carries owner, date, and consequence.
 
 One addition, and it is a choice between two, never both: the open item or the concession after the recommendation. Both in the same email reads as a lost account.
 
@@ -248,8 +259,9 @@ Before:
 > Hi team! Quick update on the landing page. I've implemented the changes we discussed and everything is now live. Let me know if you spot any issues!
 
 After:
-> landing page is live
-> the pricing table looks wrong on mobile, looking at it now
+> landing page is live, shout if anything looks off
+
+The Before is 27 words, so the budget is zero additions. If the writer knows about a problem, it goes in as a second line in their words. Nothing gets invented to make the message look human.
 
 ### LinkedIn or public post
 
@@ -257,11 +269,11 @@ Apply: 1, 4, 5, 6, 8. This is the format where the stated takeaway is most entre
 
 ### Client report or long-form update
 
-Apply: 1, 5, 6, 7, 8. Skip 2 and 3 where the client is paying for a decision. A report that ends "I don't know" is a bad report. A report that ends "here's the recommendation, and here's what would change my mind" is honest and closed at once.
+Apply: 1, 4, 5, 6, 7, 8. Skip 2 and 3 where the client is paying for a decision. A report that ends "I don't know" is a bad report. A report that ends "here's the recommendation, and here's what would change my mind" is honest and closed at once.
 
 ### Landing page or marketing copy
 
-Apply: 1, 5, 6. Skip 2, 3, 7. Marketing copy is meant to be single-track and resolved; that is not an AI tell there, that is the job. The tells that matter are the vague claim and the mood-setting opener. Run `copy-that-sells` for generation, then this skill.
+Apply: 1, 4, 5, 6, 8. Skip 2, 3, 7. Marketing copy is meant to be single-track and resolved; that is not an AI tell there, that is the job. The tells that matter are the explained last line, the vague claim, the mood-setting opener, sensation used as decoration, and the warm paragraph after the CTA. Run `copy-that-sells` for generation, then this skill.
 
 ---
 
@@ -318,4 +330,4 @@ The defence is the same one the corpus points at: variance. Apply what the diagn
 
 ## Source
 
-Adapted from the findings of Russell, Rajendhran, Pham, Iyyer, and Wieting, "StoryScope: Investigating idiosyncrasies in AI fiction" (preprint, 2026). arXiv:2604.03136. https://github.com/jenna-russell/storyscope
+Adapted from the findings of Russell, Rajendhran, Pham, Iyyer, and Wieting, "StoryScope: Investigating idiosyncrasies in AI fiction" (COLM 2026). arXiv:2604.03136v6. https://github.com/jenna-russell/storyscope

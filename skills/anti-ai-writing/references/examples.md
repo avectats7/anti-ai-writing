@@ -382,6 +382,8 @@ After: "I will show you the four ads we ran last year. Two worked. Two did not. 
 
 These ten drafts pass the Layer 1 banned list. No banned words, no em dashes, no rule of three. They still read as machine-written, and the reason is structural. See `discourse-tells.md`.
 
+Read the After versions with the source test in mind. Where an After carries a number, a date, a place or a problem that the Before does not, assume the writer supplied it in the thread. In a real edit, every fact that is not in the draft must trace to the writer, the thread or the data. If it does not, cut instead of adding.
+
 ### 31. Client update with a stated takeaway
 
 Before:
@@ -402,10 +404,9 @@ Before:
 Diagnosis: chat message built like an email. Greeting, context, body, sign-off. Real chat has no architecture.
 
 After:
-"landing page changes are on staging
-pricing table breaks on mobile though, on it"
+"landing page changes from tuesday are on staging, shout if anything looks off"
 
-Why it works: two facts, no scaffolding, one unresolved. That is what a person types.
+Why it works: one fact, one ask, no scaffolding. That is what a person types. If the writer knows about an open problem (the pricing table breaking on mobile, say), it goes in as a second line. If not, nothing gets invented to make the message look human.
 
 ### 33. Cold email that opens on mood
 
@@ -427,9 +428,9 @@ Before:
 Diagnosis: emotion rendered as physical sensation, twice, in two sentences.
 
 After:
-"The client fired us by email on a Thursday. I was more embarrassed than anything else."
+"The client fired us by email. I read it three times."
 
-Why it works: names the feeling, and names an unexpected one, which no model reaches for.
+Why it works: reports what happened and keeps the one physical detail that actually happened (reading it three times). The original never named the feeling, so the rewrite does not invent one. If the writer says what they felt ("honestly, I was more embarrassed than anything"), use their word: a named feeling, and an unexpected one, is the strongest version.
 
 ### 35. Recommendation with manufactured closure
 

@@ -2,8 +2,8 @@
 name: anti-ai-writing
 description: Edits writing to remove AI tells, in English and Spanish. Layer 1 removes banned words ("delve," "unlock," "leverage," "robust," and 50+ others), banned phrases ("in today's fast-paced world," "it is worth noting that"), banned structures (em dashes, en dashes, compound-word hyphens, the default rule of three, bulleted bold-title lists, "Furthermore") and weak verbs ("utilize," "serves as a"). Layer 2 removes discourse tells that survive a surface edit, such as stated takeaways, atmospheric openers, manufactured closure, vague references, epilogues. Use it when the user says "make this sound human," "remove the AI tells," "humanise this," "proofread for AI," "this reads like an LLM," "make this less corporate," or shares a draft and wants it sharper and more human. Strict review mode audits a draft and returns a verdict and findings, not a rewrite. Use it for "strict review," "audit this," "score this," "does this pass," "review estricto," or any request for a judgement.
 metadata:
-  source: "Tats anti-AI writing ruleset (Era 1 / Era 2 / Era 3 banned word + phrase + structure list, full compound-hyphen rule, weak-verb substitution table). Discourse layer adapted from Russell et al. 2026, StoryScope (arXiv:2604.03136)."
-  version: 2.2.0
+  source: "Tats anti-AI writing ruleset (Era 1 / Era 2 / Era 3 banned word + phrase + structure list, full compound-hyphen rule, weak-verb substitution table). Discourse layer adapted from Russell et al., StoryScope, COLM 2026 (arXiv:2604.03136v6)."
+  version: 2.3.0
 ---
 
 # Anti-AI Writing
@@ -24,9 +24,11 @@ The skill edits at two levels. You must do both passes.
 
 **Layer 2, the discourse.** What the piece explains, what it resolves, what it names, how it starts and ends, and whether it speaks to the reader. `references/discourse-tells.md` and `references/discourse-rewrites.md` give the rules for this layer.
 
-Layer 2 is necessary because Layer 1 is not sufficient. Russell et al. (2026) measured 61,608 stories from one human source and five models. Discourse features alone separated human from AI writing at 93.2% macro-F1, with no access to word choice or punctuation. Then the researchers removed the surface artifacts from the AI stories and ran the test again. Detection went to 93.9%. A clean surface did not change the structure.
+Layer 2 is necessary because Layer 1 is not sufficient. Russell et al. (COLM 2026) measured 61,608 stories: for each of 10,272 prompts, one human story and one story from each of five models. Discourse features alone separated human from AI writing at 93.2% macro-F1, with no access to word choice or punctuation. Then the researchers removed the surface artifacts from 278 Gemini stories and ran the test again. Detection fell only from 95.5% to 93.9%. A clean surface did not change the structure.
 
-Thus a draft can obey every rule in `banned-list.md` and still read as machine writing. Layer 2 fixes that problem.
+Thus a draft can obey every rule in `banned-list.md` and still read as machine writing. Layer 2 fixes that problem. Layer 1 stays necessary too: classifiers that read the raw text still caught AI writing at 99.7% or better.
+
+The structural habits travel together. In the paper, no single dimension came close to the full result on its own, and removing any one of them cost almost nothing, because the habits occur together. When you find one, look for its neighbours.
 
 Layer 2 has three limits. These limits are mandatory:
 
@@ -44,7 +46,7 @@ If the edit is not trivial, read the reference files. They are short.
 
 - `references/banned-list.md`: the full Era 1, Era 2 and Era 3 banned word list, the banned phrases, the banned structural patterns and the weak-verb substitution table. A master alphabetical list at the bottom helps you scan quickly.
 - `references/rewrites.md`: how to fix each type of violation. Word-level replacements, phrase-level rewrites and structural rewrites for em dashes, the rule of three, bulleted bold titles and formulaic transitions.
-- `references/discourse-tells.md`: Layer 2. Eight structural habits to cut, six human signals to restore, the Claude-specific fingerprint, the batch convergence rule, a ten-question scan checklist and the registers where Layer 2 does not apply.
+- `references/discourse-tells.md`: Layer 2. Eight structural habits to cut, six human signals to restore, the Claude-specific fingerprint, why one fix is not enough, the batch convergence rule, a ten-question scan checklist, the registers where Layer 2 does not apply and a map of every core feature in the source paper.
 - `references/discourse-rewrites.md`: how to fix each structural habit, with worked pairs in email, chat, LinkedIn, client report and landing page. It also gives register playbooks, sequence-level editing, and what to do when a Layer 2 fix makes the text less clear.
 - `references/strict-review.md`: audit mode. The scorecard, the verdict table, what is not a violation and the output format for reviews.
 - `references/examples.md`: 40 before-and-after pairs. Tweets, emails, marketing copy, blog intros and Slack messages, plus ten pairs that show only the discourse layer.
@@ -104,14 +106,14 @@ Be strict. A banned word inside a long sentence is still a violation. A compound
 
 ### 2b. Scan the discourse layer
 
-First, check the register. If the text is legal, compliance, procedural or technical documentation, skip this step. Say that you skipped it in the Notes block.
+First, check the register. If the text is legal, compliance, procedural or technical documentation, skip this step, except for the three cuts in the narrow exception under Edge Cases. Say that you skipped it in the Notes block.
 
 Then check the length band. The band sets which habits apply and how many additions you can make:
 
 | Band | Applies | Additions |
 |---|---|---|
 | Under 40 words | No scaffolding, one concrete specific, no stated takeaway | 0 |
-| 40 to 200 words | Habits 1, 5, 6, 7, 8 | 1 |
+| 40 to 200 words | Habits 1, 4, 5, 6, 7, 8 | 1 |
 | 200 to 800 words | All eight habits | 2 |
 | Over 800 words | All eight plus time jumps and thread structure | 3 |
 
@@ -122,7 +124,7 @@ Then answer the ten-question checklist in `references/discourse-tells.md`:
 1. Does the last sentence explain what the piece meant?
 2. Does everything in it serve one clean line?
 3. Does it end with the writer in control of an unresolved situation?
-4. Is any emotion expressed as a physical sensation instead of named?
+4. Is any emotion expressed as a physical sensation instead of named, or dressed in smell, light, weather, or inner monologue it does not need?
 5. Does it open on mood, scene, or restated context instead of content?
 6. Is there at least one real name, number, or date?
 7. Is there at least one moment that acknowledges the reader?
@@ -187,6 +189,7 @@ Then write a second short block for the discourse layer. Name only what you foun
 - Atmospheric opener: first paragraph sets mood, content starts in paragraph two
 - No named specifics in three of four claims
 - Epilogue: closing paragraph adds nothing
+- Sensory garnish: the smell of the office in paragraph two, where nothing happens
 - No acknowledgement of the reader anywhere
 
 If Layer 2 does not apply to the register of the draft, write one line that says so.
@@ -249,7 +252,7 @@ Layer 2 assumes that the writer had a choice about structure. Some registers rem
 - Technical documentation and API references
 - Client reporting under a mandated house template
 
-For these registers, do Layer 1 only. Say so in the Notes block. In these registers, explicit statements, closure and single-track logic are the specification, not the tell.
+For these registers, do Layer 1, plus the narrow exception below. Say so in the Notes block. In these registers, explicit statements, closure and single-track logic are the specification, not the tell. One narrow exception: in technical documentation, procedures and STE text, still cut the closing sentence that explains why the content matters, the unnamed reference ("follow best practices") and the cheerful paragraph after the result. Each one carries no instruction and no fact. Make no restores.
 
 Two smaller gates apply in the registers where Layer 2 runs:
 

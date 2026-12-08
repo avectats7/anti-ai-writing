@@ -29,7 +29,7 @@ Do the steps in this order. If step 0 applies, stop at step 0.
 
 If the draft is legal, compliance, GDPR, procedural, Simplified Technical English, API documentation or a template that the client mandates, do these actions:
 
-1. Audit Layer 1 only.
+1. Audit Layer 1. In procedural, STE and API text, also audit three cuts: the closing sentence that explains why the content matters, the unnamed reference, and the cheerful paragraph after the result.
 2. State the register at the top of the report.
 3. Skip steps 3 to 6.
 
@@ -42,7 +42,7 @@ Count the words. Record the band, because the band sets what you can score.
 | Band | Layer 2 items in scope | Addition budget |
 |---|---|---|
 | Under 40 | Scaffolding, one specific, no stated takeaway | 0 |
-| 40 to 200 | Habits 1, 5, 6, 7, 8 | 1 |
+| 40 to 200 | Habits 1, 4, 5, 6, 7, 8 | 1 |
 | 200 to 800 | All eight habits | 2 |
 | Over 800 | All eight plus threads and time jumps | 3 |
 
@@ -59,7 +59,7 @@ For each habit in scope, write one line: met or violated, with the quote.
 1. Stated takeaway
 2. Single clean track
 3. Tidy resolution
-4. Body report
+4. Body and senses report
 5. Atmospheric opener
 6. Vague allusion
 7. Front-loaded context
@@ -87,7 +87,7 @@ Do this step if the user gave you more than one piece, or if you edited pieces f
 
 Each repeated pattern is a finding at the set level. Report set-level findings separately from the findings for each piece.
 
-Also check the set for the fingerprints that this layer itself makes: metric openers, closes with a date stamp, a concession paragraph in every recommendation, chat fragments that you added, and an open item that is always one paragraph.
+Also check the set for the fingerprints that this layer itself makes: metric openers, closes with a date stamp, a concession paragraph in every recommendation, chat fragments that you added, an open item that is always one paragraph, a reader aside in every piece, and a quote in every piece.
 
 ---
 
@@ -97,7 +97,7 @@ Findings do not all have the same value. An early version of this file gave the 
 
 **Critical.** A claim, number or attribution that is not true or that you cannot trace. A fabricated addition. An open item in client-facing work without an owner and a date. These are not style problems. You cannot balance them against other items.
 
-**Structural.** A Layer 2 habit: stated takeaway, atmospheric opener, front-loaded context, epilogue, tidy resolution, single track, body report, vague allusion. Each habit changes how the piece is built.
+**Structural.** A Layer 2 habit: stated takeaway, atmospheric opener, front-loaded context, epilogue, tidy resolution, single track, body or senses report, vague allusion. Each habit changes how the piece is built.
 
 **Surface.** A Layer 1 item: a banned word, a formula phrase, an em dash, a compound hyphen, a weak verb. Each item takes five seconds to fix.
 

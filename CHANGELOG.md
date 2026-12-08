@@ -2,6 +2,39 @@
 
 All notable changes to the `anti-ai-writing` skill.
 
+## [2.3.0]: 2026-12-08
+
+A full reread of the final StoryScope paper (COLM 2026, arXiv:2604.03136v6, appendix included) against every rule in Layer 2. Corrections first, then additions.
+
+### Fixed
+- The surface-edit result. The skill said detection "stayed at" or "went to" 93.9% after the surface edit, and the README said scrubbing the surface "did not lower it." The paper reports 95.5% before and 93.9% after, on 278 Gemini stories: a drop of 1.6 points. All three places now say that.
+- The corpus description. "One human author" was wrong: each of the 10,272 prompts was reverse-engineered from a different published human story.
+- Habit 2. The old rule allowed "one thing that does not serve the main line." The paper's human pattern is the opposite of a random tangent: second threads that echo the main theme (42% vs 21%). The rule now asks for a second thread that bears on the point from another angle.
+- The Claude fingerprint. "Low event-type diversity" claimed a direction the paper does not state. It now names the feature without a direction.
+- Citations now read "COLM 2026" instead of "preprint."
+- Signal 5 described the 42% vs 21% finding as integrating "competing threads rather than aligning everything to one point." That feature is second threads that echo the main theme. The wording now says so.
+- The 40 to 200 word band left habit 4 out without saying why. A short email can carry "my stomach dropped." Habit 4 is now in that band, in both `SKILL.md` and `discourse-tells.md`.
+- Two discourse examples broke the source test. Example 32 invented an open problem ("pricing table breaks on mobile") and example 34 invented a feeling and a weekday. Both are rewritten from what the draft said, and the discourse pairs now open with a note on where the extra facts in the other After versions come from.
+- The chat playbook in `discourse-rewrites.md` added an invented problem to a 27 word message, where the budget is zero additions. Rewritten.
+- The register playbooks for client email, client report and landing page now include habit 4, and the landing page playbook includes habit 8, in line with the habit 4 band fix and with `copy-that-sells`.
+
+### Added
+- Habit 4 is now "the body and senses report." It covers the paper's whole sensory and embodied group: smell (82% vs 57%), sensory density, nature and weather, setting as mirror, and depth of interior access, with rewrite pairs in `discourse-rewrites.md`.
+- Habit 7 now stands on the core feature (investment built before the stakes, shared by all five models), not only on DeepSeek's fingerprint.
+- Signal 3 now includes other voices: quote the real person, attributed, under the source test.
+- Calibration notes on signals 1 and 4: most human stories never address the reader, and plain labels are the dominant mode in only 29% of them. Range, not a quota.
+- Signal 6 now carries the prompt-level rarity result and the caution that rarity belongs to a combination of choices, not one odd move.
+- The Claude fingerprint now lists the uncanny mood, the 26 fingerprint count, its separability, and its rare-tail counts.
+- "Why one fix is not enough": the dimension ablations. No dimension is sufficient and none is necessary, so the habits travel together.
+- "Every core feature, mapped": all 33 core feature rows with human and AI values and the rule each one feeds.
+- Two new self-made tells to watch across a set: a reader aside in every piece, and a quote in every piece.
+- `anti-ai-writing.md` (the root ruleset) gains a short section on banned structures, pointing to the full discourse rules.
+- A narrow exception to the register gate: in technical documentation, procedures and STE, three cuts still apply (the stated takeaway, the unnamed reference, the cheerful paragraph after the result). No restores. This matches the `technical-writing-ste` skill.
+
+### Changed
+- The ten-dimension table now matches the paper's dimension labels for each core feature.
+- Removed connector dashes from the README, the root ruleset, and the dimension table, and compound hyphens from the new section of the root ruleset, which bans them.
+
 ## [2.2.0]: 2026-10-31
 
 ### Changed

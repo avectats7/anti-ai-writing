@@ -2,9 +2,9 @@
 
 > A Claude skill that edits any piece of writing to remove AI tells. Strips the words, phrases, and structures that mark a draft as machine-generated. Returns a clean rewrite that still sounds like the writer, only sharper.
 
-[![Version](https://img.shields.io/badge/version-2.2.0-brightgreen.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Claude Code](https://img.shields.io/badge/Claude-Code-orange)](https://claude.com/claude-code) [![Claude Cowork](https://img.shields.io/badge/Claude-Cowork-orange)](https://claude.com) [![Skills](https://img.shields.io/badge/skill-anti--ai-purple)](skills/anti-ai-writing/SKILL.md)
+[![Version](https://img.shields.io/badge/version-2.3.0-brightgreen.svg)](CHANGELOG.md) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Claude Code](https://img.shields.io/badge/Claude-Code-orange)](https://claude.com/claude-code) [![Claude Cowork](https://img.shields.io/badge/Claude-Cowork-orange)](https://claude.com) [![Skills](https://img.shields.io/badge/skill-anti--ai-purple)](skills/anti-ai-writing/SKILL.md)
 
-> **Available in Claude's plugin marketplace.** Install it into Claude Code in two commands — add this repo as a marketplace, then install the plugin:
+> **Available in Claude's plugin marketplace.** Install it into Claude Code in two commands. First add this repo as a marketplace, then install the plugin:
 >
 > ```bash
 > /plugin marketplace add avectats7/anti-ai-writing
@@ -19,7 +19,7 @@ Your reader can spot AI writing within a sentence. "Delve," "unlock the potentia
 
 ## What makes it different
 
-Most de-AI tools work from a word list. Swap "delve," cut the em dashes, done. A draft can pass every word check and still read as machine-written, because the giveaway is in how the piece is built: the opener that sets a mood, the last line that explains the moral, the tidy ending. StoryScope measured this: structure alone told human from AI at 93.2%, and scrubbing the surface tells did not lower it. This skill edits both layers.
+Most de-AI tools work from a word list. Swap "delve," cut the em dashes, done. A draft can pass every word check and still read as machine-written, because the giveaway is in how the piece is built: the opener that sets a mood, the last line that explains the moral, the tidy ending. StoryScope measured this: structure alone told human from AI at 93.2%, and scrubbing the surface tells from a set of AI stories moved detection only from 95.5% to 93.9%. This skill edits both layers.
 
 | | anti-ai-writing | [stop-slop](https://github.com/hardikpandya/stop-slop) | Grammarly-style proofreaders |
 |---|---|---|---|
@@ -49,7 +49,7 @@ A single skill, `anti-ai-writing`, with one entry point and six reference files.
 - `SKILL.md`. The workflow. Read draft, scan both layers, rewrite, reread aloud, output with diagnosis. Also defines strict review mode.
 - `references/banned-list.md`. The full Era 1 / Era 2 / Era 3 banned word list. Banned phrases. Banned structural patterns (em dashes, the default rule of three, bulleted bold titles, formulaic transitions, weak verbs). Spanish AI tells. Master alphabetical list at the bottom for quick scanning.
 - `references/rewrites.md`. How to fix each kind of sentence-level violation. Word-level substitutions. Phrase-level rewrites. Em dash patterns. Rule of three fixes. Bulleted-bold-title fixes. Formulaic transition fixes. Weak verb fixes. What to do when the rule kills the rhythm.
-- `references/discourse-tells.md`. The eight discourse-level tells that survive a surface edit: stated takeaways, single-track structure, manufactured closure, emotion rendered as physical sensation, atmospheric openers, vague unnamed references, front-loaded context, closing epilogue paragraph. What each is, why it reads as machine-written, how to spot it.
+- `references/discourse-tells.md`. The eight discourse-level tells that survive a surface edit: stated takeaways, single-track structure, manufactured closure, emotion and scene rendered through the body and the senses, atmospheric openers, vague unnamed references, front-loaded context, closing epilogue paragraph. What each is, why it reads as machine-written, how to spot it. Ends with a map of every core feature in the paper, with its human and AI values, to the rule that uses it.
 - `references/discourse-rewrites.md`. How to fix each discourse tell without flattening the writer's voice.
 - `references/strict-review.md`. The scoring rubric and output format for strict review mode, which audits a draft against both layers and returns a verdict plus a finding list instead of a rewrite.
 - `references/examples.md`. Before-and-after pairs across tweets, emails, LinkedIn posts, blog intros, marketing copy, About pages, internal communication, discourse-level rewrites, and Spanish examples. Calibration set for the skill.
@@ -62,15 +62,17 @@ The skill works in any language. The English banned list is the most complete. T
 
 ## What inspired v2
 
-Version 2 came out of one paper: **StoryScope: Investigating idiosyncrasies in AI fiction** (Russell, Rajendhran, Pham, Iyyer, and Wieting, 2026).
+Version 2 came out of one paper: **StoryScope: Investigating idiosyncrasies in AI fiction** (Russell, Rajendhran, Pham, Iyyer, and Wieting), published at COLM 2026.
 
-The authors asked whether you could tell human writing from AI writing *without* looking at word choice or syntax, using only discourse-level choices like character agency and chronological structure. Across 61,608 stories written to the same prompts by one human and five models (Claude Sonnet 4.6, GPT-5.4, Gemini 3 Flash, DeepSeek V3.2, Kimi K2.5), those structural features alone separated human from machine at 93.2%. Stripping the surface tells barely moved the number.
+The authors asked whether you could tell human writing from AI writing *without* looking at word choice or syntax, using only discourse-level choices like character agency and chronological structure. Across 61,608 stories, one published human story and five model stories for each of 10,272 prompts (Claude Sonnet 4.6, GPT-5.4, Gemini 3 Flash, DeepSeek V3.2, Kimi K2.5), those structural features alone separated human from machine at 93.2%. Stripping the surface tells barely moved the number: 95.5% before the edit, 93.9% after.
 
 That is the whole argument for Layer 2. You can scrub every banned word and still read as a machine, because the fingerprint lives in the structure. v2 exists to catch that.
 
 v2.1 goes back to the source repo and maps the skill's editing habits onto StoryScope's full 304-feature taxonomy, so the discourse layer is grounded in the measurement instrument, not only the paper's summary.
 
-Paper: [arXiv:2604.03136](https://arxiv.org/abs/2604.03136). Code and data: [github.com/jenna-russell/storyscope](https://github.com/jenna-russell/storyscope)
+v2.3 rereads the final paper end to end, appendix included. It maps all 33 core feature rows to a rule, adds the sensory findings to habit 4, corrects habit 2 to the human pattern (a second thread that echoes the main point, not a random aside), corrects the Claude fingerprint, and adds the ablation result: the habits travel together, so one fix is not enough.
+
+Paper: [arXiv:2604.03136](https://arxiv.org/abs/2604.03136) (v6, COLM 2026). Code and data: [github.com/jenna-russell/storyscope](https://github.com/jenna-russell/storyscope)
 
 ---
 

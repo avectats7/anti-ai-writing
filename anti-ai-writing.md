@@ -1,6 +1,6 @@
 # Anti-AI Writing Rules
 
-These rules apply to every single piece of writing produced for or by Tats. No exceptions. The goal is writing that sounds like a sharp, experienced human — not a language model trying to sound like one.
+These rules apply to every single piece of writing produced for or by Tats. No exceptions. The goal is writing that sounds like a sharp, experienced human, not a language model trying to sound like one.
 
 ---
 
@@ -10,9 +10,9 @@ If a sentence could have been written by ChatGPT, rewrite it. If a word appears 
 
 ---
 
-## Banned Words — Never Use These
+## Banned Words: Never Use These
 
-### Era 1 Words (2023–mid 2024) — The Original AI Tells
+### Era 1 Words (2023 to mid 2024): The Original AI Tells
 These became famous as ChatGPT fingerprints. Avoid all of them.
 
 - Additionally
@@ -35,7 +35,7 @@ These became famous as ChatGPT fingerprints. Avoid all of them.
 - Valuable
 - Vibrant
 
-### Era 2 Words (mid 2024–mid 2025) — The GPT-4o Generation
+### Era 2 Words (mid 2024 to mid 2025): The GPT-4o Generation
 The model evolved. These took over. Still banned.
 
 - Align with / Aligning with
@@ -51,7 +51,7 @@ The model evolved. These took over. Still banned.
 - Underscore *(repeat)*
 - Vibrant *(repeat)*
 
-### Era 3 Words (mid 2025 onwards) — Current AI Fingerprints
+### Era 3 Words (mid 2025 onwards): Current AI Fingerprints
 What the latest models still lean on. Banned.
 
 - Emphasizing *(repeat)*
@@ -105,7 +105,7 @@ Banned regardless of era.
 
 ---
 
-## Banned Phrases — Never Use These
+## Banned Phrases: Never Use These
 
 ### Sycophantic Openers
 Never open with praise for the question or topic.
@@ -206,7 +206,7 @@ Em dashes and en dashes are a known AI writing tell and make prose feel like it 
 
 Hyphens in compound words are also forbidden. Write around them. "Go-to-market" becomes "GTM" or "go to market." "Pre-launch" becomes "before launch." "Mid-raise" becomes "mid raise" or reword entirely. If a term is so established it cannot be rewritten (a proper name, an acronym), use the shortest accepted form.
 
-The one exception: hyphens within acronyms that are standard industry usage (e.g. B2B, B2C) are acceptable because they are not punctuation — they are part of the term itself.
+The one exception: hyphens within acronyms that are standard industry usage (e.g. B2B, B2C) are acceptable because they are not punctuation. They are part of the term itself.
 
 ### Excessive Bullet Points
 When everything becomes a list, nothing gets communicated clearly. Prefer prose. Reserve bullets for genuinely list-like things: steps, items, comparisons. Not for ideas that belong in a sentence.
@@ -230,13 +230,32 @@ AI uses these to stitch paragraphs together mechanically. They should almost alw
 
 - Furthermore,
 - Moreover,
-- Additionally, *(doubly banned — also on word list)*
+- Additionally, *(doubly banned: also on word list)*
 - Subsequently,
 - Accordingly,
 - In addition,
 - As previously mentioned,
 - As noted above,
 - With that in mind,
+
+---
+
+## Banned Structures: The Shape of the Piece
+
+A draft can avoid every word above and still read as written by a machine. The StoryScope study (Russell et al., COLM 2026) separated human from AI fiction at 93.2% using structure alone, with word choice held out, and cleaning the surface barely moved that number. These are the structural habits to cut. The full rules, with the evidence and the registers where they do not apply, are in `skills/anti-ai-writing/references/discourse-tells.md`.
+
+- **The stated takeaway.** The last sentence explains what the piece meant. Delete it. End on the last concrete thing.
+- **The single clean track.** Everything serves one line, every loose end tied. Keep the real second thread that bears on the point.
+- **The tidy resolution.** The writer ends in control of something that is not resolved. Say it is open and stop.
+- **The body and senses report.** "My stomach dropped." The smell of the office. The light over the harbour. Name the feeling or the fact instead.
+- **The atmospheric opener.** A scene or a mood before the content. Open on the content.
+- **The vague allusion.** "Industry research suggests." Name the study, the company, the date, the person.
+- **The rebuilt context.** Rebuilding history the reader already has. Reference it, do not reconstruct it.
+- **The epilogue.** One warm paragraph after the message is done, every sentence at the same volume. Cut it. Let one line be louder.
+
+When the same template shows up in every piece of a set, the set is the tell. Vary the opener, the length, and the close.
+
+These structure rules do not apply to legal, compliance, Simplified Technical English, or API documentation, where explicit, closed text on a single track is the specification. Three cuts still apply in technical documentation: the stated takeaway, the vague allusion, and the epilogue, because each removes a sentence with no instruction and no fact.
 
 ---
 
@@ -253,7 +272,7 @@ AI uses these to stitch paragraphs together mechanically. They should almost alw
 
 ---
 
-## Quick Reference — The Banned Word Master List
+## Quick Reference: The Banned Word Master List
 
 *Alphabetical. If it's here, do not use it.*
 
